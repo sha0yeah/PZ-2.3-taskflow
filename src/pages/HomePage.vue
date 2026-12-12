@@ -57,6 +57,12 @@ const { projectCount } = storeToRefs(projectStore);
         </div>
       </section>
 
+      <f7-block>
+        <f7-button href="/server-data/" fill>
+          Серверні дані
+        </f7-button>
+      </f7-block>
+
       <section class="tf3-section">
         <div class="tf3-section-heading">
           <div>
